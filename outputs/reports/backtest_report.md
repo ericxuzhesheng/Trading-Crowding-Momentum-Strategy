@@ -12,14 +12,14 @@ Sharpe uses annualized arithmetic daily excess returns under `sqrt(252) * mean(r
 
 | Strategy                            | Annual Return   | Annual Vol   |   Sharpe | Max Drawdown   | Average Turnover   |   Final NAV |
 |:------------------------------------|:----------------|:-------------|---------:|:---------------|:-------------------|------------:|
-| Configured-Universe EW Reference    | 6.70%           | 12.85%       |    0.588 | -20.66%        | N/A                |       1.785 |
-| Composite Crowding-Score Control    | 11.90%          | 14.66%       |    0.870 | -26.26%        | 0.751              |       2.731 |
-| CSI 300 Buy & Hold                  | 1.60%           | 19.54%       |    0.182 | -42.16%        | N/A                |       1.153 |
-| Convex Mom-Crowding                 | 12.67%          | 12.03%       |    1.091 | -13.82%        | 0.402              |       2.904 |
-| Convex Mom-Crowding + Trend         | 8.73%           | 10.67%       |    0.868 | -13.12%        | 0.333              |       2.113 |
-| Capped Top-30% Mom-Crowding         | 8.72%           | 14.31%       |    0.678 | -26.22%        | 0.874              |       2.110 |
-| Capped Top-30% Mom-Crowding + Trend | 7.22%           | 12.60%       |    0.637 | -19.66%        | 0.631              |       1.864 |
-| 5D Momentum Control                 | 4.26%           | 15.00%       |    0.364 | -31.17%        | 1.075              |       1.452 |
+| Configured-Universe EW Reference    | 6.77%           | 12.85%       |    0.594 | -20.66%        | N/A                |       1.796 |
+| Composite Crowding-Score Control    | 11.98%          | 14.65%       |    0.875 | -26.26%        | 0.751              |       2.748 |
+| CSI 300 Buy & Hold                  | 1.67%           | 19.54%       |    0.186 | -42.16%        | N/A                |       1.159 |
+| Convex Mom-Crowding                 | 12.73%          | 12.03%       |    1.095 | -13.82%        | 0.402              |       2.918 |
+| Convex Mom-Crowding + Trend         | 8.75%           | 10.67%       |    0.870 | -13.12%        | 0.333              |       2.116 |
+| Capped Top-30% Mom-Crowding         | 8.80%           | 14.31%       |    0.684 | -26.22%        | 0.874              |       2.125 |
+| Capped Top-30% Mom-Crowding + Trend | 7.24%           | 12.60%       |    0.639 | -19.66%        | 0.631              |       1.868 |
+| 5D Momentum Control                 | 4.36%           | 15.00%       |    0.370 | -31.17%        | 1.075              |       1.464 |
 
 The Configured-Universe EW Reference averages all configured return slots each day, fills unavailable returns with zero, and does not estimate turnover or costs. Benchmark turnover shown as N/A was not modeled.
 
@@ -28,7 +28,7 @@ The Configured-Universe EW Reference averages all configured return slots each d
 | Period            | Annual Return   | Annual Vol   |   Sharpe | Max Drawdown   |
 |:------------------|:----------------|:-------------|---------:|:---------------|
 | Before 2023-01-01 | 13.15%          | 11.96%       |    1.129 | -11.54%        |
-| From 2023-01-01   | 12.11%          | 12.11%       |    1.042 | -13.82%        |
+| From 2023-01-01   | 12.24%          | 12.10%       |    1.052 | -13.82%        |
 
 This is a single descriptive time split. It does not establish a frozen or fully untouched out-of-sample test.
 
@@ -36,12 +36,12 @@ This is a single descriptive time split. It does not establish a frozen or fully
 
 | Cost per Traded Notional   | Case     | Annual Return   | Annual Vol   |   Sharpe | Max Drawdown   |   Final NAV |
 |:---------------------------|:---------|:----------------|:-------------|---------:|:---------------|------------:|
-| 0 bps                      | Scenario | 13.37%          | 12.03%       |    1.144 | -13.58%        |       3.068 |
-| 1 bps                      | Scenario | 13.14%          | 12.03%       |    1.126 | -13.66%        |       3.012 |
-| 2 bps                      | Scenario | 12.91%          | 12.03%       |    1.108 | -13.74%        |       2.958 |
-| 3 bps                      | Base     | 12.67%          | 12.03%       |    1.091 | -13.82%        |       2.904 |
-| 5 bps                      | Scenario | 12.21%          | 12.02%       |    1.056 | -13.98%        |       2.799 |
-| 10 bps                     | Scenario | 11.07%          | 12.02%       |    0.967 | -14.39%        |       2.554 |
+| 0 bps                      | Scenario | 13.43%          | 12.03%       |    1.148 | -13.58%        |       3.083 |
+| 1 bps                      | Scenario | 13.19%          | 12.03%       |    1.130 | -13.66%        |       3.027 |
+| 2 bps                      | Scenario | 12.96%          | 12.03%       |    1.113 | -13.74%        |       2.972 |
+| 3 bps                      | Base     | 12.73%          | 12.03%       |    1.095 | -13.82%        |       2.918 |
+| 5 bps                      | Scenario | 12.27%          | 12.02%       |    1.060 | -13.98%        |       2.813 |
+| 10 bps                     | Scenario | 11.12%          | 12.02%       |    0.972 | -14.39%        |       2.566 |
 
 Each rate is charged per unit of gross L1 traded notional. A complete switch from one fully invested portfolio to another has L1 turnover of 2.0 and therefore charges both sell and buy legs.
 
