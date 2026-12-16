@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Universe-30%20Multi--Asset%20Funds-f3c63f?style=for-the-badge&labelColor=4a4f59" alt="Universe">
-  <img src="https://img.shields.io/badge/Period-2018-2026%20%7C%2056923%20obs-4caf50?style=for-the-badge&labelColor=4a4f59" alt="Period">
+  <img src="https://img.shields.io/badge/Period-2018-2026%20%7C%2056951%20obs-4caf50?style=for-the-badge&labelColor=4a4f59" alt="Period">
   <img src="https://img.shields.io/badge/Research-Convex%20QP%20%7C%20Temporal%20Split%20%7C%20Cost%20Stress-9853e6?style=for-the-badge&labelColor=4a4f59" alt="Research Design">
   <img src="https://img.shields.io/badge/PYTHON-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=4a4f59" alt="Python">
   <img src="https://img.shields.io/badge/LICENSE-MIT-111111?style=for-the-badge&labelColor=4a4f59" alt="MIT">
@@ -66,7 +66,7 @@
 
 ### 实证结果与证据边界
 
-本次前复权数据运行覆盖 2018-01-02 至 2026-12-15，配置中共有 30 只场内基金，各标的按可用历史进入，合计 56923 条日频记录。
+本次前复权数据运行覆盖 2018-01-02 至 2026-12-15，配置中共有 30 只场内基金，各标的按可用历史进入，合计 56951 条日频记录。
 
 主实验 `momentum_crowding_convex` 在所有信号有效且历史充足的标的上连续求权重，单标的上限为 15%，风险估计使用 120 日收缩协方差。求解状态和历史不足时的确定性回退均记录在输出中，自动报告会列出当前统计。以下数字均为历史回测结果，用于比较研究设计，不代表实盘收益。
 
@@ -74,23 +74,23 @@
 
 | 策略 | 年化收益 | 年化波动 | Sharpe | 最大回撤 | 最终净值 |
 |:---|---:|---:|---:|---:|---:|
-| 全配置资产等权参照 | 6.60% | 12.85% | 0.58 | -20.66% | 1.772 |
-| 复合拥挤度得分对照 | 11.02% | 14.67% | 0.81 | -24.52% | 2.549 |
-| 沪深300 ETF 买入持有 | 1.60% | 19.53% | 0.18 | -42.16% | 1.153 |
-| 凸优化动量 - 拥挤度 | 12.56% | 11.94% | 1.09 | -13.81% | 2.884 |
-| 凸优化动量 - 拥挤度 + 趋势过滤 | 8.76% | 10.63% | 0.87 | -12.78% | 2.121 |
-| 动量 - 拥挤度 top30 上限等权 | 8.72% | 14.30% | 0.68 | -25.68% | 2.113 |
-| 动量 - 拥挤度 top30 上限等权 + 趋势过滤 | 7.39% | 12.58% | 0.65 | -19.46% | 1.892 |
-| 5 日动量对照 | 4.15% | 15.00% | 0.36 | -31.17% | 1.439 |
+| 全配置资产等权参照 | 6.59% | 12.85% | 0.58 | -20.66% | 1.770 |
+| 复合拥挤度得分对照 | 11.73% | 14.66% | 0.86 | -26.26% | 2.698 |
+| 沪深300 ETF 买入持有 | 1.59% | 19.53% | 0.18 | -42.16% | 1.151 |
+| 凸优化动量 - 拥挤度 | 12.52% | 12.02% | 1.08 | -13.82% | 2.874 |
+| 凸优化动量 - 拥挤度 + 趋势过滤 | 8.66% | 10.66% | 0.86 | -13.12% | 2.103 |
+| 动量 - 拥挤度 top30 上限等权 | 8.45% | 14.31% | 0.66 | -26.22% | 2.067 |
+| 动量 - 拥挤度 top30 上限等权 + 趋势过滤 | 7.12% | 12.59% | 0.63 | -19.66% | 1.851 |
+| 5 日动量对照 | 4.14% | 15.00% | 0.36 | -31.17% | 1.438 |
 
 “全配置资产等权参照”每天平均全部配置标的的收益，尚无可用行情的标的按零收益处理，并且没有估算换手和成本。因此它只用于提供粗略的收益参照。
 
 #### 结果解读
 
 <!-- OPTIMIZED_SUMMARY_ZH_START -->
-- 主实验「凸优化动量 - 拥挤度」在全样本记录年化 12.56%、标准 Sharpe 1.09、最大回撤 -13.81%，周均 L1 换手为 0.398。
-- 在相同信号定义下，旧 top30% 上限等权配置的 Sharpe 为 0.68、最大回撤为 -25.68%；凸优化配置对应 1.09 和 -13.81%。两种配置的资产纳入、持仓上限和实际总暴露均有差异，因此这里只报告观察到的比较。
-- 以 2023-01-01 为界进行时间切分，较早区间 Sharpe 为 1.18，较晚区间为 0.98。这个结果用于检查时间稳定性，不代表完全未观察的样本外检验。
+- 主实验「凸优化动量 - 拥挤度」在全样本记录年化 12.52%、标准 Sharpe 1.08、最大回撤 -13.82%，周均 L1 换手为 0.402。
+- 在相同信号定义下，旧 top30% 上限等权配置的 Sharpe 为 0.66、最大回撤为 -26.22%；凸优化配置对应 1.08 和 -13.82%。两种配置的资产纳入、持仓上限和实际总暴露均有差异，因此这里只报告观察到的比较。
+- 以 2023-01-01 为界进行时间切分，较早区间 Sharpe 为 1.13，较晚区间为 1.02。这个结果用于检查时间稳定性，不代表完全未观察的样本外检验。
 - 优化器使用 15% 单标的上限与 750 bp-equivalent 的 L1 换手正则。该系数控制交易稳定性，实际成本假设另按每单位成交名义本金计费。
 <!-- OPTIMIZED_SUMMARY_ZH_END -->
 
@@ -101,12 +101,12 @@
 
 | 每单位成交成本 | 口径 | 年化收益 | 年化波动 | Sharpe | 最大回撤 | 最终净值 |
 |---:|:---|---:|---:|---:|---:|---:|
-| 0 bps | 情景 | 13.25% | 11.95% | 1.142 | -13.57% | 3.046 |
-| 1 bps | 情景 | 13.02% | 11.95% | 1.124 | -13.64% | 2.991 |
-| 2 bps | 情景 | 12.79% | 11.94% | 1.107 | -13.73% | 2.937 |
-| 3 bps | 基准 | 12.56% | 11.94% | 1.089 | -13.81% | 2.884 |
-| 5 bps | 情景 | 12.11% | 11.94% | 1.054 | -13.97% | 2.781 |
-| 10 bps | 情景 | 10.97% | 11.93% | 0.966 | -14.38% | 2.539 |
+| 0 bps | 情景 | 13.22% | 12.03% | 1.132 | -13.58% | 3.037 |
+| 1 bps | 情景 | 12.98% | 12.03% | 1.115 | -13.66% | 2.982 |
+| 2 bps | 情景 | 12.75% | 12.02% | 1.097 | -13.74% | 2.928 |
+| 3 bps | 基准 | 12.52% | 12.02% | 1.079 | -13.82% | 2.874 |
+| 5 bps | 情景 | 12.06% | 12.02% | 1.044 | -13.98% | 2.771 |
+| 10 bps | 情景 | 10.92% | 12.01% | 0.956 | -14.39% | 2.527 |
 <!-- COST_SENSITIVITY_ZH_END -->
 
 成本率按每单位模拟成交名义本金收取，而换手采用完整 L1 口径 `sum(abs(w_target - w_previous))`。因此从现金建仓至 100% 仓位的换手为 1，从一个满仓组合完全切换到另一个满仓组合的换手为 2，后者会同时计入卖出和买入两侧成本。3 bps 仅为基准回测假设，不能视作券商佣金报价，也不同于优化器的 750 bp-equivalent 换手正则。
@@ -280,7 +280,7 @@ The evaluation separates standard daily excess-return Sharpe from the CAGR-to-vo
 
 ### Empirical Results and Evidence Boundary
 
-The latest forward-adjusted run covers 2018-01-02 to 2026-12-15 and contains 56923 daily observations across 30 configured listed funds over their available histories.
+The latest forward-adjusted run covers 2018-01-02 to 2026-12-15 and contains 56951 daily observations across 30 configured listed funds over their available histories.
 
 The main `momentum_crowding_convex` experiment optimizes across every instrument with a valid signal and sufficient history. It uses a 15% single-instrument cap and a 120-day shrunk covariance estimate. Solver states and deterministic insufficient-history fallbacks are recorded in the outputs, and the generated report gives the current counts. Every figure below comes from a historical backtest and supports comparison within this research design; it does not represent live performance.
 
@@ -288,23 +288,23 @@ Sharpe uses `sqrt(252) * mean(daily_return - daily_rf) / std(daily_return)`. The
 
 | Strategy | Annual Return | Annual Vol | Sharpe | Max Drawdown | Final NAV |
 |:---|---:|---:|---:|---:|---:|
-| Configured-Universe EW Reference | 6.60% | 12.85% | 0.58 | -20.66% | 1.772 |
-| Composite Crowding-Score Control | 11.02% | 14.67% | 0.81 | -24.52% | 2.549 |
-| CSI 300 Buy & Hold | 1.60% | 19.53% | 0.18 | -42.16% | 1.153 |
-| Convex Mom-Crowding | 12.56% | 11.94% | 1.09 | -13.81% | 2.884 |
-| Convex Mom-Crowding + Trend | 8.76% | 10.63% | 0.87 | -12.78% | 2.121 |
-| Capped Top-30% Mom-Crowding | 8.72% | 14.30% | 0.68 | -25.68% | 2.113 |
-| Capped Top-30% Mom-Crowding + Trend | 7.39% | 12.58% | 0.65 | -19.46% | 1.892 |
-| 5D Momentum Control | 4.15% | 15.00% | 0.36 | -31.17% | 1.439 |
+| Configured-Universe EW Reference | 6.59% | 12.85% | 0.58 | -20.66% | 1.770 |
+| Composite Crowding-Score Control | 11.73% | 14.66% | 0.86 | -26.26% | 2.698 |
+| CSI 300 Buy & Hold | 1.59% | 19.53% | 0.18 | -42.16% | 1.151 |
+| Convex Mom-Crowding | 12.52% | 12.02% | 1.08 | -13.82% | 2.874 |
+| Convex Mom-Crowding + Trend | 8.66% | 10.66% | 0.86 | -13.12% | 2.103 |
+| Capped Top-30% Mom-Crowding | 8.45% | 14.31% | 0.66 | -26.22% | 2.067 |
+| Capped Top-30% Mom-Crowding + Trend | 7.12% | 12.59% | 0.63 | -19.66% | 1.851 |
+| 5D Momentum Control | 4.14% | 15.00% | 0.36 | -31.17% | 1.438 |
 
 The Configured-Universe EW Reference averages returns across all configured slots each day, fills unavailable returns with zero, and does not estimate turnover or costs. It is included only as a rough return reference.
 
 #### Results Interpretation
 
 <!-- OPTIMIZED_SUMMARY_EN_START -->
-- The main Convex Mom-Crowding experiment records 12.56% annualized return, a standard Sharpe of 1.09, -13.81% max drawdown, and 0.398 average weekly L1 turnover over the full sample.
-- Under the same signal definition, the legacy capped top-30% configuration records Sharpe of 0.68 and max drawdown of -25.68%; the convex configuration records 1.09 and -13.81%. Eligible assets, position caps, and resulting exposure also differ, so the comparison does not isolate a causal effect.
-- A 2023-01-01 temporal split reports Sharpe of 1.18 in the earlier segment and 0.98 in the later segment. This stability diagnostic does not establish a fully untouched out-of-sample test.
+- The main Convex Mom-Crowding experiment records 12.52% annualized return, a standard Sharpe of 1.08, -13.82% max drawdown, and 0.402 average weekly L1 turnover over the full sample.
+- Under the same signal definition, the legacy capped top-30% configuration records Sharpe of 0.66 and max drawdown of -26.22%; the convex configuration records 1.08 and -13.82%. Eligible assets, position caps, and resulting exposure also differ, so the comparison does not isolate a causal effect.
+- A 2023-01-01 temporal split reports Sharpe of 1.13 in the earlier segment and 1.02 in the later segment. This stability diagnostic does not establish a fully untouched out-of-sample test.
 - The optimizer uses a 15% single-instrument cap and 750 bp-equivalent L1 turnover regularizer. Realized transaction costs are modeled separately per unit of traded notional.
 <!-- OPTIMIZED_SUMMARY_EN_END -->
 
@@ -315,12 +315,12 @@ These scenarios hold signals and target weights fixed and only reprice gross L1 
 
 | Cost per Traded Notional | Case | Annual Return | Annual Vol | Sharpe | Max Drawdown | Final NAV |
 |---:|:---|---:|---:|---:|---:|---:|
-| 0 bps | Scenario | 13.25% | 11.95% | 1.142 | -13.57% | 3.046 |
-| 1 bps | Scenario | 13.02% | 11.95% | 1.124 | -13.64% | 2.991 |
-| 2 bps | Scenario | 12.79% | 11.94% | 1.107 | -13.73% | 2.937 |
-| 3 bps | Base | 12.56% | 11.94% | 1.089 | -13.81% | 2.884 |
-| 5 bps | Scenario | 12.11% | 11.94% | 1.054 | -13.97% | 2.781 |
-| 10 bps | Scenario | 10.97% | 11.93% | 0.966 | -14.38% | 2.539 |
+| 0 bps | Scenario | 13.22% | 12.03% | 1.132 | -13.58% | 3.037 |
+| 1 bps | Scenario | 12.98% | 12.03% | 1.115 | -13.66% | 2.982 |
+| 2 bps | Scenario | 12.75% | 12.02% | 1.097 | -13.74% | 2.928 |
+| 3 bps | Base | 12.52% | 12.02% | 1.079 | -13.82% | 2.874 |
+| 5 bps | Scenario | 12.06% | 12.02% | 1.044 | -13.98% | 2.771 |
+| 10 bps | Scenario | 10.92% | 12.01% | 0.956 | -14.39% | 2.527 |
 <!-- COST_SENSITIVITY_EN_END -->
 
 The rate is charged per unit of traded notional, while turnover uses the full L1 definition `sum(abs(w_target - w_previous))`. Moving from cash to a fully invested portfolio has turnover 1; completely replacing one fully invested portfolio with another has turnover 2 and charges both sell and buy legs. The 3 bps base case is a backtest assumption, not a broker quote, and is separate from the optimizer's 750 bp-equivalent turnover regularizer.
