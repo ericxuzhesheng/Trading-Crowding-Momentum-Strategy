@@ -434,3 +434,7 @@ Additional figures
 ### License
 
 This project is licensed under the MIT License.
+
+## 同花顺数据对账
+
+将行情面板最近 6 个交易日的 ETF 收盘收益与同花顺前复权日线对账。白银 LOF 单独标记为不支持。日收益和窗口累计收益超过 10 bp 标记复核。缺数、差异和接口错误会单独记录。现有数据源和研究结果仅由原流程更新。配置 Actions Secret `HITHINK_FINANCE_API_KEY` 后，检查结果见工作流的 `hithink-cross-check` 产物。缺少凭据时报告 `skipped`。
