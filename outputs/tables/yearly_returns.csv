@@ -6,7 +6,7 @@
 2023,all_index_equal_weight,0.03717759704645052
 2024,all_index_equal_weight,0.1407097396977932
 2025,all_index_equal_weight,0.2689996998631581
-2026,all_index_equal_weight,-0.04239835000401371
+2026,all_index_equal_weight,-0.04974059618240789
 2019,crowding_top_quantile,0.1751803046611211
 2020,crowding_top_quantile,0.24053487120065875
 2021,crowding_top_quantile,0.13829627697723912
@@ -14,7 +14,7 @@
 2023,crowding_top_quantile,0.035346456868051046
 2024,crowding_top_quantile,0.18008369283933656
 2025,crowding_top_quantile,0.40188081101234285
-2026,crowding_top_quantile,0.05415677909801753
+2026,crowding_top_quantile,0.04354319861584566
 2019,csi300_etf_buy_hold,0.38604229656044686
 2020,csi300_etf_buy_hold,0.2907714843749991
 2021,csi300_etf_buy_hold,-0.04029639141089958
@@ -22,7 +22,7 @@
 2023,csi300_etf_buy_hold,-0.09751127443594132
 2024,csi300_etf_buy_hold,0.17406461646849203
 2025,csi300_etf_buy_hold,0.20836372792825375
-2026,csi300_etf_buy_hold,-0.13525698237891026
+2026,csi300_etf_buy_hold,-0.1413011172998765
 2019,momentum_crowding_convex,0.2567344019246125
 2020,momentum_crowding_convex,0.29153244830869385
 2021,momentum_crowding_convex,0.16699534485181466
@@ -30,7 +30,7 @@
 2023,momentum_crowding_convex,0.03425487855715703
 2024,momentum_crowding_convex,0.09141154726406908
 2025,momentum_crowding_convex,0.27459840858008744
-2026,momentum_crowding_convex,0.08321801215712465
+2026,momentum_crowding_convex,0.0805358224002315
 2019,momentum_crowding_convex_trend,0.19648664361757673
 2020,momentum_crowding_convex_trend,0.20087608644503296
 2021,momentum_crowding_convex_trend,0.1318643802308317
@@ -38,7 +38,7 @@
 2023,momentum_crowding_convex_trend,-0.036214394367464986
 2024,momentum_crowding_convex_trend,-0.029732752333992196
 2025,momentum_crowding_convex_trend,0.27459840858008566
-2026,momentum_crowding_convex_trend,0.10623308445586543
+2026,momentum_crowding_convex_trend,0.1047695798221886
 2019,momentum_crowding_penalty,0.14367353981682007
 2020,momentum_crowding_penalty,0.3476768876751968
 2021,momentum_crowding_penalty,0.1743321550235668
@@ -46,7 +46,7 @@
 2023,momentum_crowding_penalty,-0.034123764191481776
 2024,momentum_crowding_penalty,0.008258226703653282
 2025,momentum_crowding_penalty,0.24001336574919985
-2026,momentum_crowding_penalty,0.033705917832835164
+2026,momentum_crowding_penalty,0.02198747936812695
 2019,momentum_crowding_penalty_trend,0.09043041278540298
 2020,momentum_crowding_penalty_trend,0.2582829901593575
 2021,momentum_crowding_penalty_trend,0.1160185488609291
@@ -54,7 +54,7 @@
 2023,momentum_crowding_penalty_trend,-0.06667247036338153
 2024,momentum_crowding_penalty_trend,-0.03306607401063255
 2025,momentum_crowding_penalty_trend,0.2400133657492003
-2026,momentum_crowding_penalty_trend,0.1286386473011254
+2026,momentum_crowding_penalty_trend,0.12437377134716687
 2019,momentum_top_quantile,0.13363278601437245
 2020,momentum_top_quantile,0.31249933153605447
 2021,momentum_top_quantile,0.06263714400205034
@@ -62,4 +62,4 @@
 2023,momentum_top_quantile,-0.01021997971018529
 2024,momentum_top_quantile,0.004169733527004782
 2025,momentum_top_quantile,0.1942524957269045
-2026,momentum_top_quantile,-0.09015242872232054
+2026,momentum_top_quantile,-0.10005916932445691
